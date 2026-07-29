@@ -1,0 +1,19 @@
+ExternalId,AccountExternalId,ContactExternalId,ProductExternalId,Name,SerialNumber,Status,Quantity,Price,PurchaseDate,InstallDate,Description
+ASST-001,ACCT-001,CONT-001,PROD-002,Coastline - Fibre 400 Sydney,SN-FIB400-0001,Installed,1,299.00,2025-03-10,2025-03-24,Primary fibre link at Sydney depot
+ASST-002,ACCT-001,CONT-002,PROD-008,Coastline - Mobile Fleet L x80,SN-MOBL-0001,Installed,80,69.00,2025-03-10,2025-03-15,Fleet mobile plans for drivers
+ASST-003,ACCT-002,CONT-003,PROD-012,Riverina - SD-WAN 9 Sites,SN-SDWAN-0001,Installed,9,199.00,2024-11-01,2024-12-05,Managed SD-WAN across clinics
+ASST-004,ACCT-002,CONT-004,PROD-003,Riverina - Fibre 1000 HQ,SN-FIB1000-0001,Installed,1,499.00,2024-11-01,2024-11-20,Gigabit fibre at head office
+ASST-005,ACCT-003,CONT-005,PROD-002,Blue Mountains - Fibre 400,SN-FIB400-0002,Installed,1,299.00,2026-06-20,2026-07-02,Upgraded fibre for brewery
+ASST-006,ACCT-004,CONT-006,PROD-010,Meridian - Hosted PBX 72 Seats,SN-PBX-0001,Installed,72,25.00,2025-08-15,2025-09-01,Hosted PBX for advisory firm
+ASST-007,ACCT-005,CONT-008,PROD-006,Outback - Fixed Wireless Site A,SN-FW-0001,Installed,1,129.00,2025-01-12,2025-02-01,Fixed wireless at primary mine site
+ASST-008,ACCT-005,CONT-008,PROD-014,Outback - Static IP /29,SN-IP29-0001,Installed,1,20.00,2025-01-12,2025-02-01,Static IP block for remote gateway
+ASST-009,ACCT-006,CONT-009,PROD-010,Sunshine Coast - PBX 40 Seats,SN-PBX-0002,Installed,40,25.00,2024-09-05,2024-09-20,Hosted PBX across branches
+ASST-010,ACCT-007,CONT-010,PROD-011,Tasman - SIP Trunk 30 Channels,SN-SIP-0001,Installed,30,12.00,2025-05-18,2025-06-01,SIP trunking for import/export voice
+ASST-011,ACCT-010,CONT-013,PROD-013,Capital Legal - MPLS Port,SN-MPLS-0001,Installed,3,650.00,2025-07-01,2025-07-25,MPLS ports linking offices
+ASST-012,ACCT-011,CONT-014,PROD-009,Northern Rivers - IoT SIM x60,SN-IOT-0001,Installed,60,15.00,2025-10-01,2025-10-10,IoT SIMs for farm sensors
+ASST-013,ACCT-012,CONT-015,PROD-003,Portside - Dedicated Fibre 1000,SN-FIB1000-0002,Installed,1,499.00,2026-05-30,2026-06-18,Dedicated gigabit fibre at factory
+ASST-014,ACCT-012,CONT-015,PROD-014,Portside - Static IP /29,SN-IP29-0002,Installed,1,20.00,2026-05-30,2026-06-18,Static IP block for factory servers
+ASST-015,ACCT-014,CONT-017,PROD-005,Swan Valley - NBN 250,SN-NBN250-0001,Installed,1,169.00,2025-04-11,2025-04-22,NBN business plan at cellar door
+ASST-016,ACCT-015,CONT-018,PROD-012,Pilbara - SD-WAN 4 Sites,SN-SDWAN-0002,Installed,4,199.00,2025-02-20,2025-03-15,SD-WAN across remote energy sites
+ASST-017,ACCT-015,CONT-018,PROD-015,Pilbara - Managed Firewall,SN-FWMGD-0001,Installed,4,180.00,2025-02-20,2025-03-15,Managed firewalls at remote sites
+ASST-018,ACCT-002,CONT-004,PROD-015,Riverina - Managed Firewall,SN-FWMGD-0002,Registered,1,180.00,2026-07-15,,Pending install at new clinic

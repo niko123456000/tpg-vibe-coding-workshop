@@ -1,0 +1,13 @@
+ExternalId,AccountExternalId,Name,StageName,Amount,CloseDate,Probability,Type,LeadSource,NextStep,Description
+OPP-001,ACCT-001,Coastline - Fleet Mobile Expansion,Proposal/Price Quote,84000,2026-09-15,65,Existing Customer - Upgrade,Partner Referral,Send revised quote for 120 mobile seats,Expand mobile fleet plans across new depots
+OPP-002,ACCT-002,Riverina - SD-WAN 3 New Sites,Negotiation/Review,120000,2026-08-30,80,Existing Customer - Upgrade,Web,Legal review of MSA,Add SD-WAN to three new clinics
+OPP-003,ACCT-003,Blue Mountains - Fibre Upgrade 400,Closed Won,7200,2026-06-20,100,Existing Customer - Upgrade,Trade Show,Provisioning scheduled,Upgrade from NBN to Fibre 400
+OPP-004,ACCT-004,Meridian - Hosted PBX Rollout,Value Proposition,45000,2026-10-10,50,New Customer,Referral,Demo hosted PBX to partners,Replace legacy phone system with hosted PBX
+OPP-005,ACCT-005,Outback - Remote Site Private Network,Proposal/Price Quote,240000,2026-11-05,60,New Customer,Partner Referral,Site survey at two locations,Private network with satellite backup
+OPP-006,ACCT-006,Sunshine Coast - PBX Seat Growth,Qualification,12000,2026-09-28,30,Existing Customer - Upgrade,Web,Confirm headcount forecast,Additional hosted PBX seats for new branch
+OPP-007,ACCT-008,Adelaide EdTech - Fibre 400 + Voice,Prospecting,18000,2026-12-01,20,New Customer,Web,Schedule discovery call,Fibre400 and cloud voice for new office
+OPP-008,ACCT-010,Capital Legal - MPLS Between Offices,Negotiation/Review,95000,2026-08-22,75,New Customer,Referral,Finalise SLA terms,Secure MPLS linking three offices
+OPP-009,ACCT-012,Portside - Dedicated Fibre + Static IP,Closed Won,36000,2026-05-30,100,New Customer,Cold Call,Handover to delivery,Dedicated fibre with /29 static IP block
+OPP-010,ACCT-013,Great Barrier - Mobile Broadband Fleet,Prospecting,9600,2026-11-20,15,New Customer,Web,Send info pack,Mobile broadband for dive boats
+OPP-011,ACCT-015,Pilbara - Managed Firewall + SD-WAN,Proposal/Price Quote,72000,2026-10-18,55,Existing Customer - Upgrade,Partner Referral,Present security architecture,Managed security across remote sites
+OPP-012,ACCT-011,Northern Rivers - IoT SIM Scale-Up,Qualification,14400,2026-09-12,35,Existing Customer - Upgrade,Partner Referral,Validate device count,Scale IoT SIMs for new sensor deployment

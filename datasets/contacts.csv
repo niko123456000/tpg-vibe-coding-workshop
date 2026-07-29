@@ -1,0 +1,21 @@
+ExternalId,AccountExternalId,FirstName,LastName,Title,Email,Phone,MobilePhone,MailingCity,MailingState,LeadSource
+CONT-001,ACCT-001,Priya,Nair,IT Manager,priya.nair@coastlinelogistics.com.au,+61 2 8123 4502,+61 412 555 101,Sydney,NSW,Partner Referral
+CONT-002,ACCT-001,Daniel,O'Brien,Chief Operating Officer,daniel.obrien@coastlinelogistics.com.au,+61 2 8123 4503,+61 412 555 102,Sydney,NSW,Partner Referral
+CONT-003,ACCT-002,Meredith,Chan,CIO,meredith.chan@riverinahealth.com.au,+61 2 6921 7789,+61 413 555 103,Wagga Wagga,NSW,Web
+CONT-004,ACCT-002,Tomas,Kovac,Network Administrator,tomas.kovac@riverinahealth.com.au,+61 2 6921 7790,+61 413 555 104,Wagga Wagga,NSW,Web
+CONT-005,ACCT-003,Ellie,Watson,Owner,ellie.watson@bmbrewing.com.au,+61 2 4782 3391,+61 414 555 105,Katoomba,NSW,Trade Show
+CONT-006,ACCT-004,Rajesh,Menon,Managing Partner,rajesh.menon@meridianadvisers.com.au,+61 3 9654 1121,+61 415 555 106,Melbourne,VIC,Referral
+CONT-007,ACCT-004,Sophie,Laurent,Operations Lead,sophie.laurent@meridianadvisers.com.au,+61 3 9654 1122,+61 415 555 107,Melbourne,VIC,Referral
+CONT-008,ACCT-005,Grant,Fitzgerald,Site Comms Manager,grant.fitzgerald@outbackmining.com.au,+61 8 9021 6645,+61 416 555 108,Kalgoorlie,WA,Partner Referral
+CONT-009,ACCT-006,Amara,Okafor,Principal,amara.okafor@screalty.com.au,+61 7 5443 8813,+61 417 555 109,Maroochydore,QLD,Web
+CONT-010,ACCT-007,Lachlan,Reed,Logistics Director,lachlan.reed@tasmanfreight.com.au,+61 3 6234 5591,+61 418 555 110,Hobart,TAS,Cold Call
+CONT-011,ACCT-008,Yuki,Tanaka,Co-Founder,yuki.tanaka@adelaideedtech.com.au,+61 8 8212 4478,+61 419 555 111,Adelaide,SA,Web
+CONT-012,ACCT-009,Marcus,Bennett,General Manager,marcus.bennett@territorytourism.com.au,+61 8 8941 2201,+61 420 555 112,Darwin,NT,Trade Show
+CONT-013,ACCT-010,Helena,Vasquez,Practice Manager,helena.vasquez@capitallegal.com.au,+61 2 6247 9901,+61 421 555 113,Canberra,ACT,Referral
+CONT-014,ACCT-011,Bruce,Campbell,Operations Manager,bruce.campbell@nragri.com.au,+61 2 6621 3346,+61 422 555 114,Lismore,NSW,Partner Referral
+CONT-015,ACCT-012,Wei,Zhang,Plant IT Lead,wei.zhang@portsidemfg.com.au,+61 3 9314 6678,+61 423 555 115,Melbourne,VIC,Cold Call
+CONT-016,ACCT-013,Isla,Murphy,Owner,isla.murphy@gbdive.com.au,+61 7 4051 2289,+61 424 555 116,Cairns,QLD,Web
+CONT-017,ACCT-014,Nikolas,Petrou,Distribution Manager,nikolas.petrou@swanvalleywines.com.au,+61 8 9296 5512,+61 425 555 117,Perth,WA,Trade Show
+CONT-018,ACCT-015,Fatima,Al-Rashid,Infrastructure Lead,fatima.alrashid@pilbaraenergy.com.au,+61 8 9173 4401,+61 426 555 118,Port Hedland,WA,Partner Referral
+CONT-019,ACCT-005,Jack,Thompson,Procurement Officer,jack.thompson@outbackmining.com.au,+61 8 9021 6646,+61 427 555 119,Kalgoorlie,WA,Partner Referral
+CONT-020,ACCT-001,Anita,Desai,Fleet Coordinator,anita.desai@coastlinelogistics.com.au,+61 2 8123 4504,+61 428 555 120,Sydney,NSW,Partner Referral

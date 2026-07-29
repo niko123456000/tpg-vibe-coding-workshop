@@ -1,0 +1,19 @@
+ExternalId,AccountExternalId,ContactExternalId,Subject,Description,Status,Priority,Origin,Type,Reason
+CASE-001,ACCT-001,CONT-001,Intermittent fibre dropouts at Sydney depot,Fibre link dropping several times daily affecting fleet dispatch,In Progress,High,Phone,Problem,Equipment Complexity
+CASE-002,ACCT-002,CONT-004,SD-WAN failover not triggering,Secondary link not taking over during primary outage at clinic 4,Escalated,High,Web,Problem,Performance
+CASE-003,ACCT-003,CONT-005,Billing query on fibre upgrade,Customer queries prorated charge after Fibre 400 upgrade,Closed,Low,Email,Question,Billing
+CASE-004,ACCT-004,CONT-006,Request additional PBX seats,Need 8 additional hosted PBX seats provisioned,New,Medium,Phone,Feature Request,Installation
+CASE-005,ACCT-005,CONT-008,Satellite backup latency high,High latency on satellite failover during primary outage,In Progress,High,Phone,Problem,Performance
+CASE-006,ACCT-006,CONT-009,Voicemail not delivering to email,Hosted PBX voicemail-to-email failing for two users,New,Medium,Web,Problem,Equipment Design
+CASE-007,ACCT-007,CONT-010,International call rates clarification,Customer requesting breakdown of intl calling charges,Closed,Low,Email,Question,Billing
+CASE-008,ACCT-009,CONT-012,Seasonal bandwidth boost request,Request temporary bandwidth increase for tourist season,New,Medium,Phone,Feature Request,Installation
+CASE-009,ACCT-010,CONT-013,MPLS latency between offices,Latency higher than SLA between Canberra and Sydney office,Escalated,High,Phone,Problem,Performance
+CASE-010,ACCT-011,CONT-014,IoT SIM not connecting,Six IoT SIMs failing to register on network,In Progress,Medium,Web,Problem,Equipment Complexity
+CASE-011,ACCT-012,CONT-015,Static IP reassignment,Request to reassign one static IP to new server,Closed,Low,Web,Feature Request,Installation
+CASE-012,ACCT-013,CONT-016,Mobile broadband coverage query,Question about coverage at offshore reef locations,New,Low,Email,Question,Other
+CASE-013,ACCT-014,CONT-017,NBN speed below expected,Speeds consistently below plan during peak hours,In Progress,Medium,Phone,Problem,Performance
+CASE-014,ACCT-015,CONT-018,Firewall blocking legitimate traffic,Managed firewall rule blocking SCADA traffic,Escalated,High,Phone,Problem,Equipment Design
+CASE-015,ACCT-001,CONT-020,Add mobile lines for new drivers,Provision 15 new mobile lines for driver onboarding,New,Medium,Phone,Feature Request,Installation
+CASE-016,ACCT-002,CONT-003,After-hours support contact update,Update the escalation contact for after-hours support,Closed,Low,Email,Question,Other
+CASE-017,ACCT-005,CONT-019,Invoice dispute on data overage,Dispute over data overage charges on remote site plan,In Progress,Medium,Email,Question,Billing
+CASE-018,ACCT-004,CONT-007,Softphone app login failures,Multiple users unable to log into softphone app,New,High,Web,Problem,Equipment Complexity

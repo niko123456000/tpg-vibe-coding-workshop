@@ -1,0 +1,16 @@
+ExternalId,Name,ProductCode,Family,Description,IsActive,UnitPrice
+PROD-001,TPG Business Fibre 100/40,FIB-100,Fixed Internet,Symmetric-capable business fibre 100/40 Mbps with SLA,true,149.00
+PROD-002,TPG Business Fibre 400/100,FIB-400,Fixed Internet,High-speed business fibre 400/100 Mbps with SLA,true,299.00
+PROD-003,TPG Business Fibre 1000/400,FIB-1000,Fixed Internet,Gigabit business fibre 1000/400 Mbps with priority SLA,true,499.00
+PROD-004,TPG NBN Business 100,NBN-100,Fixed Internet,NBN business plan 100/40 Mbps unlimited,true,109.00
+PROD-005,TPG NBN Business 250,NBN-250,Fixed Internet,NBN business plan 250/100 Mbps unlimited,true,169.00
+PROD-006,TPG Fixed Wireless Business,FW-BUS,Fixed Internet,Fixed wireless broadband for regional/remote sites,true,129.00
+PROD-007,TPG Mobile Business Plan S,MOB-S,Mobile,Small business mobile plan 20GB with unlimited calls,true,39.00
+PROD-008,TPG Mobile Business Plan L,MOB-L,Mobile,Large business mobile plan 100GB with unlimited calls and intl,true,69.00
+PROD-009,TPG IoT SIM 5GB,IOT-5,Mobile,Machine-to-machine data SIM 5GB for sensors and devices,true,15.00
+PROD-010,TPG Hosted PBX Seat,PBX-SEAT,Voice,Cloud hosted PBX per-user seat with softphone,true,25.00
+PROD-011,TPG SIP Trunk Channel,SIP-CH,Voice,SIP trunk voice channel for on-prem PBX,true,12.00
+PROD-012,TPG SD-WAN Site License,SDWAN-SITE,Networking,Managed SD-WAN per-site license with orchestration,true,199.00
+PROD-013,TPG MPLS Port 100Mbps,MPLS-100,Networking,Dedicated MPLS access port 100 Mbps,true,650.00
+PROD-014,TPG Static IP Block /29,IP-29,Networking,Block of 5 usable static public IPv4 addresses,true,20.00
+PROD-015,TPG Managed Firewall,FW-MGD,Security,Managed next-gen firewall with 24/7 monitoring,true,180.00
